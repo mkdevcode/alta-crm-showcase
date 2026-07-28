@@ -63,8 +63,6 @@ ALTA CRM separates the public-facing "showcase" listing from the internal "hidde
 
 ---
 
----
-
 ## 📬 Contact & Inquiries
 
 - **Primary Contact:** Please respond via the platform/email where this profile link was shared.
